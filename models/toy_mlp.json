@@ -1,0 +1,22 @@
+{
+  "input_dim": 4,
+  "layers": [
+    {
+      "type": "dense",
+      "in_features": 4,
+      "out_features": 8,
+      "weights_file": "dense1_w.bin",
+      "bias_file": "dense1_b.bin"
+    },
+    {
+      "type": "relu"
+    },
+    {
+      "type": "dense",
+      "in_features": 8,
+      "out_features": 3,
+      "weights_file": "dense2_w.bin",
+      "bias_file": "dense2_b.bin"
+    }
+  ]
+}
